@@ -1,0 +1,88 @@
+[
+  {
+    "id": "CLI-000003",
+    "key": "RM-PRO-BK3N-QWZG",
+    "type": "PRO",
+    "status": "ATTIVA",
+    "activations": 3,
+    "maxActivations": 2,
+    "club": "Brixia",
+    "contact": "Giugni Roberto",
+    "email": "",
+    "phone": "",
+    "notes": "",
+    "createdAt": "2026-11-06T16:06:22.969Z",
+    "activatedAt": "2026-11-06T16:06:22.969Z",
+    "lastUpdate": "2026-11-07T19:30:27.619Z",
+    "history": [
+      {
+        "date": "2026-11-06T16:06:22.969Z",
+        "event": "CREATA"
+      },
+      {
+        "date": "2026-11-07T07:35:39.403Z",
+        "event": "REVOCATA",
+        "from": "ATTIVA"
+      },
+      {
+        "date": "2026-11-07T07:54:54.036Z",
+        "event": "ATTIVA",
+        "from": "REVOCATA"
+      },
+      {
+        "date": "2026-11-07T07:56:58.309Z",
+        "event": "SOSPESA",
+        "from": "ATTIVA"
+      },
+      {
+        "date": "2026-11-07T19:30:27.619Z",
+        "event": "ATTIVA",
+        "from": "SOSPESA"
+      }
+    ],
+    "devices": []
+  },
+  {
+    "id": "CLI-000004",
+    "key": "RM-SOC-VCMM-37AQ",
+    "type": "SOCIETA",
+    "status": "ATTIVA",
+    "activations": 3,
+    "maxActivations": 2,
+    "club": "Brixia Rugby",
+    "contact": "Mavilla Vittorio",
+    "email": "vittorio.mavilla@tiemme.com",
+    "phone": "",
+    "notes": "",
+    "createdAt": "2026-11-06T16:17:42.493Z",
+    "activatedAt": "2026-11-06T16:17:42.493Z",
+    "lastUpdate": "2026-12-08T16:13:21.146Z",
+    "history": [
+      {
+        "date": "2026-11-06T16:17:42.493Z",
+        "event": "CREATA"
+      },
+      {
+        "date": "2026-11-07T19:34:07.049Z",
+        "event": "SOSPESA",
+        "from": "ATTIVA"
+      },
+      {
+        "date": "2026-11-07T19:45:15.561Z",
+        "event": "ATTIVA",
+        "from": "SOSPESA"
+      },
+      {
+        "date": "2026-11-07T20:51:48.294Z",
+        "event": "SOSPESA",
+        "from": "ATTIVA"
+      },
+      {
+        "date": "2026-12-08T16:13:21.146Z",
+        "event": "ATTIVA",
+        "from": "SOSPESA"
+      }
+    ],
+    "devices": []
+  }
+]
